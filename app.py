@@ -440,7 +440,7 @@ with hl:
     with hb5:
         st.markdown('<div class="btn-cyn">', unsafe_allow_html=True)
         if st.button("🔗 Dup", key="h_dup", use_container_width=True):
-            st.switch_page("pages/nego.py")
+            st.switch_page("pages/dup.py")
         st.markdown("</div>", unsafe_allow_html=True)
     with hb6:
         st.markdown('<div class="btn-pur">', unsafe_allow_html=True)
@@ -737,7 +737,7 @@ with fc5:
     st.markdown("<div style='height:10px'></div>", unsafe_allow_html=True)
     st.markdown('<div class="btn-cyn">', unsafe_allow_html=True)
     if st.button("🔗  Duplicate Vendors", key="fc_dup", use_container_width=True):
-        st.switch_page("pages/nego.py")
+        st.switch_page("pages/dup.py")
     st.markdown("</div>", unsafe_allow_html=True)
 
 with fc6:
@@ -769,7 +769,7 @@ with fc6:
     st.markdown("<div style='height:10px'></div>", unsafe_allow_html=True)
     st.markdown('<div class="btn-pur">', unsafe_allow_html=True)
     if st.button("🤝  Negotiator", key="fc_neg", use_container_width=True):
-        st.switch_page("pages/dup.py")
+        st.switch_page("pages/nego.py")
     st.markdown("</div>", unsafe_allow_html=True)
 
 with fc7:
@@ -886,12 +886,12 @@ with cc4:
 with cc5:
     st.markdown('<div class="btn-cyn">', unsafe_allow_html=True)
     if st.button("🔗 Duplicates", key="cta_dup", use_container_width=True):
-        st.switch_page("pages/nego.py")
+        st.switch_page("pages/dup.py")
     st.markdown("</div>", unsafe_allow_html=True)
 with cc6:
     st.markdown('<div class="btn-pur">', unsafe_allow_html=True)
     if st.button("🤝 Negotiate", key="cta_neg", use_container_width=True):
-        st.switch_page("pages/dup.py")
+        st.switch_page("pages/nego.py")
     st.markdown("</div>", unsafe_allow_html=True)
 with cc7:
     st.markdown('<div class="btn-ora">', unsafe_allow_html=True)
