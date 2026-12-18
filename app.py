@@ -445,7 +445,7 @@ with hl:
     with hb6:
         st.markdown('<div class="btn-pur">', unsafe_allow_html=True)
         if st.button("🤝 Neg", key="h_neg", use_container_width=True):
-            st.switch_page("pages/dup.py")
+            st.switch_page("pages/nego.py")
         st.markdown("</div>", unsafe_allow_html=True)
     with hb7:
         st.markdown('<div class="btn-ora">', unsafe_allow_html=True)
